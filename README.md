@@ -11,4 +11,4 @@ Logic Daily is an offline puzzle game that does not collect, store, or share any
 
 ## Contact
 If you have any questions, please contact:
-your-email@example.com
+logicdaily365@gmail.com
